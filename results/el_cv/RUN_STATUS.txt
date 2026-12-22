@@ -1,0 +1,5 @@
+completed_cv_trainings=30/30
+ordinary=15/15
+grouped=15/15
+seeds=17,42,123
+source=EL_MIST_FINAL_RESULTS.zip (CV portion only)

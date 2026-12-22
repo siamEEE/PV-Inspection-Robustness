@@ -1,0 +1,8 @@
+PV MIST IR CLASSIFICATION CACHED RUN
+run_status=COMPLETE_15_OF_15
+complete=True
+completed_runs=15/15
+elapsed_hours=0.832
+runtime_gate={"checked": true, "epoch1_sec": 23.507354974746704, "projected_h": 3.331821864909596}
+
+Paper-use rule: use mean±SD and paired bootstrap only if complete=True.

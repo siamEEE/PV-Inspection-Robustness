@@ -1,0 +1,25 @@
+{
+  "project": "EL partition sensitivity (CV-only extract)",
+  "dataset": "ELPV",
+  "backbone": "convnext_tiny",
+  "input_size": 224,
+  "batch_size": 32,
+  "ordinary_cv_primary_seed": 42,
+  "ordinary_cv_extra_seeds": [
+    17,
+    123
+  ],
+  "optimizer": "AdamW",
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "scheduler": "CosineAnnealingLR",
+  "eta_min": 1e-06,
+  "max_epochs": 40,
+  "early_stopping_patience": 7,
+  "checkpoint_metric": "validation macro-F1",
+  "classification_loss": "unweighted cross-entropy",
+  "grouping_claim": "ordering-derived sensitivity proxy only; not authoritative module IDs",
+  "run_cutoff_hours": 9.65,
+  "base_seed": 2026,
+  "provenance": "CV fields from the original executed combined-run config"
+}

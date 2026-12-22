@@ -1,0 +1,33 @@
+{
+  "project": "PV MIST EL corrected domain-only experiment",
+  "dataset": "ELPV",
+  "task": "binary functional-vs-defective classification",
+  "backbone": "convnext_tiny",
+  "pretrained": "ImageNet",
+  "input_size": 224,
+  "batch_size": 32,
+  "domain_seeds": [
+    17,
+    42,
+    123
+  ],
+  "split": "ordinary stratified 70/15/15 independently inside mono and poly",
+  "split_stratification": "ELPV four-level probability/severity annotation",
+  "candidate_groups_used": false,
+  "source_validation": "labeled source validation; early stopping on macro-F1",
+  "target_adaptation_data": "unlabeled target TRAIN only",
+  "target_validation_in_adaptation": false,
+  "target_test": "sealed until final evaluation",
+  "optimizer": "AdamW",
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "scheduler": "CosineAnnealingLR",
+  "eta_min": 1e-06,
+  "max_epochs": 40,
+  "early_stopping_patience": 7,
+  "classification_loss": "unweighted cross-entropy",
+  "coral_lambda": 1.0,
+  "prediction_threshold": 0.5,
+  "bootstrap_replicates": 2000,
+  "base_seed": 2026
+}

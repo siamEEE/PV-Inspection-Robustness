@@ -1,0 +1,10 @@
+FINAL_COMPLETE=True
+elapsed_hours=1.495
+config_hash=5922d9f1de75
+source_only=6/6
+coral=6/6
+dann=6/6
+total_runs=18/18
+candidate_group_used=False
+target_adaptation_data=target_train_only_unlabeled
+target_test=sealed

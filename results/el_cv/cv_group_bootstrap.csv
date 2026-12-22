@@ -1,0 +1,2 @@
+comparison,groups,n_boot,observed_delta,bootstrap_mean,ci_low,ci_high
+ordinary minus grouped,44,2000,0.09933507227894685,0.10070853164393818,0.06091965742452202,0.15310943704484314
