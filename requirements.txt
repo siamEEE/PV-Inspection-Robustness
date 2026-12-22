@@ -1,0 +1,12 @@
+# CPU-only analysis / figures
+numpy
+pandas
+matplotlib
+scikit-learn
+Pillow
+opencv-python-headless
+# GPU training notebooks: also install compatible PyTorch and torchvision
+torch
+torchvision
+timm
+jupyter
