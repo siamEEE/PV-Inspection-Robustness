@@ -1,0 +1,15 @@
+# Local datasets and training artifacts
+data/
+outputs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npy
+*.npz
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+.DS_Store
