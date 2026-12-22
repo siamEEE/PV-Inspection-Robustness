@@ -47,12 +47,7 @@ Rather than introduce another CNN architecture or combine two unpaired datasets 
 
 ## Methodology
 
-<table>
-<tr>
-<td width="50%" valign="top" align="center"><b>EL: partition and crystal-transfer protocols</b><br><img src="assets/el_methodology.png" alt="EL methodology; ordinary/grouped and mono/poly transfer" width="96%"></td>
-<td width="50%" valign="top" align="center"><b>IR: five input representations</b><br><img src="assets/ir_methodology.png" alt="IR representation classification methodology" width="96%"></td>
-</tr>
-</table>
+![Electroluminescence and infrared experimental protocols](assets/inspection-methodology.svg)
 
 ### 1 · EL inspection
 
